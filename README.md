@@ -1,0 +1,20 @@
+# Анализ качества вин - Машинное обучение
+
+## 📊 Результаты
+- **Точность:** 97.2% 
+- **Улучшение:** +17.3%
+- **Лучшая модель:** Random Forest
+- **Методология:** CRISP-DM
+
+## 🎯 Цель
+Автоматизация контроля качества вин на основе физико-химических показателей
+
+## 📁 Структура
+- `Wine_Quality_Analysis_Report.ipynb` - основной отчет
+- `winequalityN_BritvinAV.ipynb` - полный анализ
+- `winequalityN.csv` - данные
+- `requirements.txt` - зависимости
+
+## 🛠 Технологии
+Python, Scikit-learn, Pandas, Matplotlib, Seaborn
+- Методология: CRISP-DM
